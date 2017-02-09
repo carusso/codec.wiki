@@ -1,5 +1,13 @@
-Welcome to the codec wiki!
+# Welcome to the codec wiki!
 
+This is my first effort to release a library I've written for general consumption, so any feedback is welcome.
+
+## To Do
+See the main README for a list of items that I'd like to add to the module.
+
+## Miscellaneous
+
+### Formatting Assistance in Atom
 Since I write so many packet formats in the Elixir style, I wrote an Atom macro to fix the alignment of a bunch of selected packet format instructions.
 
 For example, this:
