@@ -3,11 +3,11 @@ Welcome to the codec wiki!
 Since I write so many packet formats in the Elixir style, I wrote an Atom macro to fix the alignment of a bunch of selected packet format instructions.
 
 For example, this:
-`<<`
-  `some :: 32-default(5),`
-  `fields :: 8,`
-  `put_together :: 8,`
-`>>`
+```<<
+  some :: 32-default(5),
+  fields :: 8,
+  put_together :: 8,
+>>```
 
 is transformed to this:
 `<<`
